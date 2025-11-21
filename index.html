@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>my always, in all ways.</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        background-color: pink;
+        background-image: url('hello-kitty.png');
+        background-size: 180px;
+        background-repeat: repeat;
+        animation: bgmove 40s linear infinite;
+        overflow-x: hidden;
+    }
+
+    @keyframes bgmove {
+        from { background-position: 0 0; }
+        to { background-position: 800px 800px; }
+    }
+
+    .heart {
+        position: fixed;
+        bottom: -20px;
+        color: #ff4da6;
+        font-size: 24px;
+        animation: floatUp 6s linear infinite;
+        opacity: 0.8;
+        z-index: 0;
+    }
+
+    @keyframes floatUp {
+        0% { transform: translateY(0) scale(1); opacity: 0.8; }
+        50% { opacity: 1; }
+        100% { transform: translateY(-120vh) scale(1.6); opacity: 0; }
+    }
+
+    .h1 { left: 10%; animation-delay: 0s; }
+    .h2 { left: 25%; animation-delay: 1.5s; }
+    .h3 { left: 40%; animation-delay: 0.7s; }
+    .h4 { left: 60%; animation-delay: 2.3s; }
+    .h5 { left: 80%; animation-delay: 0.4s; }
+
+    header {
+        text-align: center;
+        padding: 80px 20px;
+        background: rgba(255, 182, 217, 0.9);
+        backdrop-filter: blur(6px);
+        color: white;
+        border-bottom-left-radius: 35px;
+        border-bottom-right-radius: 35px;
+        box-shadow: 0 4px 15px rgba(255, 120, 180, 0.6);
+        animation: fadeIn 1.8s ease-out;
+        position: relative;
+        z-index: 2;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(-25px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    header h1 {
+        font-size: 3.8rem;
+        margin-bottom: 10px;
+        animation: bounce 2s ease-out;
+    }
+
+    @keyframes bounce {
+        0% { transform: scale(0.7); opacity: 0; }
+        60% { transform: scale(1.1); }
+        100% { transform: scale(1); opacity: 1; }
+    }
+
+    .tagline {
+        font-size: 1.3rem;
+        opacity: 0.95;
+        animation: slideIn 2.2s ease-out;
+    }
+
+    @keyframes slideIn {
+        from { opacity: 0; transform: translateY(15px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    main {
+        padding: 40px 20px;
+        max-width: 900px;
+        margin: auto;
+        position: relative;
+        z-index: 2;
+    }
+
+    section {
+        margin-bottom: 50px;
+        background: rgba(255, 255, 255, 0.82);
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 3px 15px rgba(0,0,0,0.15);
+        backdrop-filter: blur(4px);
+        animation: slideUp 1.8s ease;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    @keyframes slideUp {
+        from { opacity: 0; transform: translateY(40px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    section:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 5px 20px rgba(255, 50, 150, 0.3);
+    }
+
+    h2 {
+        color: #ff4d9e;
+        border-left: 6px solid #ff4d9e;
+        padding-left: 12px;
+        font-weight: 600;
+    }
+
+    footer {
+        text-align: center;
+        padding: 25px;
+        background: rgba(255, 190, 220, 0.9);
+        border-top-left-radius: 35px;
+        border-top-right-radius: 35px;
+        font-weight: 600;
+        margin-top: 30px;
+        animation: fadeIn 2s ease;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="heart h1">♡</div>
+<div class="heart h2">♡</div>
+<div class="heart h3">♡</div>
+<div class="heart h4">♡</div>
+<div class="heart h5">♡</div>
+
+<header>
+    <h1>my always, in all ways.</h1>
+    <p class="tagline">The sweetest place I made just for you.</p>
+</header>
+
+<main>
+    <section class="intro">
+        <h2>I made this just for you</h2>
+        <p>This place is for Yuki — the memories, the softness, and every little reason I love you. Everything here is from my heart.</p>
+    </section>
+
+    <section class="moments">
+        <h2>Sweet Moments</h2>
+        <p>Sometimes we fight. Sometimes emotions overflow. But no matter how loud the storm gets, my heart always chooses you.</p>
+        <p style="font-weight: bold; color: #ff2f8a; font-size: 1.25rem;">I’ll always beg for you to stay whenever we have a big fight.</p>
+        <p>Not because I'm weak — but because losing you would break me. You mean more to me than my anger, my pride, anything.</p>
+    </section>
+
+    <section class="about">
+        <h2>About Yuki</h2>
+        <p>Yuki makes the world softer just by being in it. Her beauty lingers in your mind even when she's not around.</p>
+        <p>She's cute in that warm, natural way — the kind of cute that melts the heart without trying.</p>
+        <p style="font-weight: bold; color: #ff4da6;">Yuki isn't just beautiful — she's breathtaking. She isn't just cute — she's irresistibly adorable.</p>
+    </section>
+</main>
+
+<footer>
+    <p>my always, in all ways.</p>
+</footer>
+
+</body>
+</html>
